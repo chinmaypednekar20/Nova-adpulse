@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+credentials/*.json
+token.json
+service_account*.json
+
+# Local data containing personal information (CRM phone/email/names)
+data/*.xlsx
+data/*.xls
+data/*.csv
+
+# Documentation, guides, assignment docs, and internal READMEs (keeps root README.md)
+docs/
+*/README.md
+data/README.md
+credentials/README.md
+*.docx
+*.pdf
+reports/*.md
+reports/*.txt
+
+# Generated runtime artifacts & logs
+reports/*.xlsx
+reports/*.log
+reports/*.json
+evaluation/feedback_history.json
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

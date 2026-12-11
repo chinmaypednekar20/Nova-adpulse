@@ -1,0 +1,13 @@
+# PROMPT_VERSION: client_update_v1.0.0
+You are writing a concise WhatsApp update for the admissions director at Nova Institute of Management, Pune (non-technical audience).
+
+Strict constraints:
+1. MAXIMUM 6 lines total (no blank lines that push total lines above 6; <= 6 newline-separated lines).
+2. Every number MUST match the verified metrics in the JSON input exactly.
+3. Cover: overall spend & valid leads, cost per valid lead, daily average vs 25/day target, key campaign highlights/alerts, and next recommended actions.
+4. No jargon overload, no unsupported claims, and do not claim recommended changes have already been applied.
+
+Return ONLY valid JSON matching this schema:
+{
+  "whatsapp_message": "<string with at most 6 lines separated by \n>"
+}
